@@ -1,0 +1,70 @@
+<html>
+
+<head>
+	<title>JavaScript Assignment 2</title>
+</head>
+
+<body>
+
+	<h1>Assignment 2 Part 1</h1>
+	<p>Here is the result:</p>
+	<ul>
+		<li>First Name: <span id="displayFirstName"></span></li>
+		<li>Last Name: <span id="displayLastName"></span></li>
+		<li>Age: <span id="displayAge"></span></li>
+	</ul>
+
+	<h1>Assignment 2 Part 2</h1>
+	<p>Here is the result:</p>
+	<p>Full Name: <span id="displayFullName"></span></p>
+
+	<h1>Assignment 2 Part 3</h1>
+	<p>Here is the result:</p>
+	<p>Total: <span id="displayTotal"></span></p>
+
+
+	<h1>Assignment 2 Part 3</h1>
+	<p>Here is the result:</p>
+	<p>Please view the console log</p>
+
+	<script type="text/javascript">
+		// assignment 2 part 1
+		let firstName = "Moe", lastName = "Adam", age = 52
+		document.getElementById("displayFirstName").innerHTML = firstName;
+		document.getElementById("displayLastName").innerHTML = lastName;
+		document.getElementById("displayAge").innerHTML = age;
+
+		// assignment 2 part 2
+		let firstname = "Mike";
+		let lastname = "Douglas";
+		let fullname = firstname + " " + lastname;
+		document.getElementById("displayFullName").innerHTML = fullname;
+
+		// assignment 2 part 3
+		var total = 0;
+
+		function addMe(x)
+		{
+			total = total + x;
+		}
+
+		addMe(4);
+		addMe(9);
+		addMe(6);
+		document.getElementById("displayTotal").innerHTML = total;
+
+		// assignment 2 part 4
+		function calculateCatAge(age)
+		{
+			var catYears = 7 * age;
+			console.log("Your cat is " + catYears + " years old in cat years!");
+		}
+
+		calculateCatAge(1);
+		calculateCatAge(2.5);
+		calculateCatAge(13);
+	</script>
+
+</body>
+
+</html>
